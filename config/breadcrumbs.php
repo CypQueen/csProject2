@@ -1,0 +1,52 @@
+<?php
+
+return [
+    'home' => ['label' => 'messages.home'],
+
+    'products.index' => ['parent' => 'home', 'label' => 'messages.products'],
+    'products.show' => ['parent' => 'products.index', 'parameter' => 'product'],
+    'categories.show' => ['parent' => 'products.index', 'parameter' => 'category'],
+    'stores.index' => ['parent' => 'home', 'label' => 'messages.stores'],
+    'stores.show' => ['parent' => 'stores.index', 'parameter' => 'store'],
+
+    'login' => ['parent' => 'home', 'label' => 'messages.login'],
+    'register' => ['parent' => 'home', 'label' => 'messages.register'],
+    'password.request' => ['parent' => 'login', 'label' => 'messages.forgot_password'],
+    'password.reset' => ['parent' => 'login', 'label' => 'messages.reset_password'],
+    'profile.edit' => ['parent' => 'home', 'label' => 'messages.profile'],
+    'notifications.index' => ['parent' => 'home', 'label' => 'messages.notifications'],
+    'cart.index' => ['parent' => 'products.index', 'label' => 'messages.cart'],
+    'checkout.create' => ['parent' => 'cart.index', 'label' => 'messages.checkout'],
+
+    'customer.dashboard' => ['parent' => 'home', 'label' => 'messages.dashboard', 'hidden' => true],
+    'customer.orders.index' => ['parent' => 'customer.dashboard', 'label' => 'messages.my_orders', 'hidden' => true],
+    'customer.orders.show' => ['parent' => 'customer.orders.index', 'parameter' => 'order'],
+    'customer.addresses.index' => ['parent' => 'customer.dashboard', 'label' => 'features.addresses', 'hidden' => true],
+    'customer.wishlist.index' => ['parent' => 'customer.dashboard', 'label' => 'features.wishlist', 'hidden' => true],
+
+    'seller.dashboard' => ['parent' => 'home', 'label' => 'messages.dashboard', 'hidden' => true],
+    'seller.store.edit' => ['parent' => 'seller.dashboard', 'label' => 'messages.store_profile'],
+    'seller.products.index' => ['parent' => 'seller.dashboard', 'label' => 'messages.my_products', 'hidden' => true],
+    'seller.products.create' => ['parent' => 'seller.products.index', 'label' => 'messages.add_product'],
+    'seller.products.show' => ['parent' => 'seller.products.index', 'parameter' => 'product'],
+    'seller.products.edit' => ['parent' => 'seller.products.show', 'label' => 'messages.edit'],
+    'seller.orders.index' => ['parent' => 'seller.dashboard', 'label' => 'messages.orders', 'hidden' => true],
+    'seller.orders.show' => ['parent' => 'seller.orders.index', 'parameter' => 'order'],
+    'seller.reports' => ['parent' => 'seller.dashboard', 'label' => 'messages.reports'],
+
+    'admin.dashboard' => ['parent' => 'home', 'label' => 'messages.dashboard', 'hidden' => true],
+    'admin.users.index' => ['parent' => 'admin.dashboard', 'label' => 'messages.users', 'hidden' => true],
+    'admin.users.show' => ['parent' => 'admin.users.index', 'parameter' => 'user'],
+    'admin.categories.index' => ['parent' => 'admin.dashboard', 'label' => 'messages.categories', 'hidden' => true],
+    'admin.categories.create' => ['parent' => 'admin.categories.index', 'label' => 'breadcrumbs.add_category'],
+    'admin.categories.edit' => ['parent' => 'admin.categories.index', 'parameter' => 'category', 'suffix' => 'messages.edit'],
+    'admin.products.index' => ['parent' => 'admin.dashboard', 'label' => 'messages.products', 'hidden' => true],
+    'admin.products.create' => ['parent' => 'admin.products.index', 'label' => 'messages.add_product'],
+    'admin.products.show' => ['parent' => 'admin.products.index', 'parameter' => 'product'],
+    'admin.products.edit' => ['parent' => 'admin.products.show', 'label' => 'messages.edit'],
+    'admin.orders.index' => ['parent' => 'admin.dashboard', 'label' => 'messages.orders', 'hidden' => true],
+    'admin.orders.show' => ['parent' => 'admin.orders.index', 'parameter' => 'order'],
+    'admin.reports' => ['parent' => 'admin.dashboard', 'label' => 'messages.reports'],
+    'admin.activity.index' => ['parent' => 'admin.dashboard', 'label' => 'features.activity_log', 'hidden' => true],
+    'admin.homepage.index' => ['parent' => 'admin.dashboard', 'label' => 'features.homepage_content', 'hidden' => true],
+];
