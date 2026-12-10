@@ -1,0 +1,2 @@
+<?php
+return ['breadcrumb'=>'Product navigation','gallery'=>'Product image gallery','enlarge_image'=>'Enlarge image','no_images'=>'No images are available for this product','choose_image'=>'Choose an image to display','image_number'=>'View image number :number','gallery_help'=>'Select a thumbnail to view it at full size','price'=>'Price','order_product'=>'Order this product','order_help'=>'Choose the quantity and options, then add it to your cart','quantity'=>'Quantity','login_to_order'=>'Sign in to order'];

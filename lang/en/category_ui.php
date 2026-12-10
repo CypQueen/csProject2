@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'create_title' => 'Add a new category',
+    'edit_title' => 'Edit category',
+    'form_description' => 'Manage the category, translations, and image shown to marketplace customers.',
+    'basic_information' => 'Category information',
+    'basic_information_hint' => 'Enter the Arabic and English name and description.',
+    'category_image' => 'Category image',
+    'category_image_hint' => 'Use either a file from your device or a direct image URL, not both.',
+    'upload_title' => 'Upload from your device',
+    'upload_hint' => 'JPG, PNG, or WebP up to 5 MB',
+    'choose_file' => 'Choose image',
+    'image_url' => 'External image URL',
+    'url_hint' => 'Enter a secure direct image URL beginning with https:// or http://',
+    'remove_image' => 'Remove the current image when saving',
+    'visibility' => 'Category visibility',
+    'visibility_hint' => 'Only active categories are visible in the marketplace.',
+    'active_hint' => 'Allow customers to browse this category and its available products.',
+    'live_preview' => 'Image preview',
+    'preview_hint' => 'Updates immediately when you choose a file or enter a URL.',
+    'no_image' => 'No image selected yet',
+    'category_name_placeholder' => 'Category name',
+    'marketplace_preview' => 'Approximate marketplace appearance',
+];

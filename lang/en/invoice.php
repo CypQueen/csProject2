@@ -1,0 +1,2 @@
+<?php
+return ['title'=>'Order invoice','issued_at'=>'Invoice date','seller_details'=>'Store details','customer_details'=>'Customer and delivery details','order_items'=>'Order items','print'=>'Print invoice','print_help'=>'Open a print-ready copy or save it as PDF','close'=>'Close','thank_you'=>'Thank you for choosing Homemade.','generated_note'=>'This invoice is generated electronically from the order data recorded on the platform.'];
